@@ -25,6 +25,28 @@
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:start}.contact h2{font-size:clamp(42px,5vw,72px);line-height:1.04;margin:15px 0}.contact p{max-width:400px;color:var(--muted);font-size:13px}.enquiry{display:grid;gap:12px}.enquiry label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.enquiry input,.enquiry textarea{width:100%;border:1px solid var(--line);background:#faf8f2;padding:14px 15px;color:var(--ink);outline:none}.enquiry input:focus,.enquiry textarea:focus{border-color:var(--olive)}.enquiry textarea{resize:vertical;min-height:125px}.enquiry .btn{justify-self:start}
 .footer{background:#262c25;color:#e9e5da;padding:58px 0 25px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:45px}.footer .brand{font-size:28px}.footer p,.footer a{font-size:11px;color:#c5c7bc}.footer p{max-width:290px}.footer h4{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:#bca77b;margin:5px 0 16px}.footer a{display:block;margin:8px 0}.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;display:flex;justify-content:space-between;color:#9fa397;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
 .drawer{position:fixed;z-index:60;inset:0 0 0 auto;width:min(460px,100%);background:var(--paper);padding:26px;transform:translateX(105%);transition:transform .35s;box-shadow:-20px 0 60px #0002;overflow:auto}.drawer.open{transform:none}.shade{position:fixed;z-index:55;inset:0;background:#171b17a6;opacity:0;pointer-events:none;transition:opacity .3s}.shade.open{opacity:1;pointer-events:auto}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawer-head h2{font:400 30px var(--serif)}.close{border:0;background:none;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.bag-item{display:grid;grid-template-columns:82px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}.bag-item img{height:100px}.bag-item h3{font:400 17px var(--serif);margin:0}.bag-item p{font-size:10px;color:var(--muted);margin:4px 0}.qty{display:flex;align-items:center;gap:8px;margin-top:10px}.qty button{width:24px;height:24px;border:1px solid var(--line);background:none}.remove{border:0;background:none;color:var(--muted);font-size:10px}.bag-total{display:flex;justify-content:space-between;padding:20px 0;font-size:12px}.bag-note{font-size:10px;color:var(--muted);line-height:1.5}.drawer .btn{width:100%;margin-top:15px}.dialog{border:0;padding:0;background:var(--paper);width:min(820px,94vw);max-width:none;color:var(--ink)}.dialog::backdrop{background:#171b17b3}.quickview{display:grid;grid-template-columns:1fr 1fr;min-height:450px}.quickview-image{min-height:450px}.quickview-copy{padding:42px;display:flex;flex-direction:column;justify-content:center}.quickview-copy h2{font:400 38px var(--serif);line-height:1.1;margin:10px 0}.quickview-copy p{font-size:12px;color:var(--muted)}.quickview-copy .btn{align-self:flex-start;margin-top:20px}.toast{position:fixed;z-index:80;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--olive-dark);color:white;padding:12px 20px;font-size:11px;letter-spacing:.04em;opacity:0;pointer-events:none;transition:.25s}.toast.on{opacity:1;transform:translate(-50%,0)}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+
+/* Scroll-controlled showroom film */
+.tour-track{height:150svh;position:relative;background:#222720;isolation:isolate}
+.tour-sticky{position:sticky;top:82px;height:calc(100svh - 82px);min-height:460px;overflow:hidden;background:#242820}
+.tour-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tour-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,24,20,.58),rgba(20,24,20,.08) 68%),linear-gradient(0deg,rgba(20,24,20,.42),transparent 48%);pointer-events:none}
+.tour-copy{position:absolute;left:max(5vw,calc((100vw - var(--wrap))/2));bottom:12%;z-index:2;color:#fff;max-width:650px;pointer-events:none}
+.tour-copy .eyebrow{color:#e3d2ad}
+.tour-copy h1{font:400 clamp(48px,7vw,100px)/.98 var(--serif);letter-spacing:-.045em;margin:16px 0 18px}
+.tour-copy p{max-width:390px;color:#f1eee6;font-size:13px;margin:0}
+.tour-topline{position:absolute;z-index:2;top:28px;left:max(5vw,calc((100vw - var(--wrap))/2));right:5vw;display:flex;justify-content:space-between;align-items:center;color:#fff;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.tour-progress{position:absolute;z-index:3;left:0;right:0;bottom:0;height:3px;background:#ffffff55}
+.tour-progress span{display:block;width:0;height:100%;background:#d4bd8c;will-change:width}
+.tour-hint{position:absolute;z-index:2;right:5vw;bottom:11%;color:#fff;font-size:9px;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.tour-hint:after{content:"↓";font-size:20px;animation:tour-bob 1.4s ease-in-out infinite}
+.tour-replay{position:absolute;z-index:4;right:5vw;bottom:10%;border:1px solid #fff;background:#f3f0e8;color:#252923;padding:12px 18px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;opacity:0;pointer-events:none;transition:opacity .25s}
+.tour-sticky.is-complete .tour-replay{opacity:1;pointer-events:auto}
+.tour-sticky.is-complete .tour-hint{opacity:0}
+@keyframes tour-bob{50%{transform:translateY(5px)}}
+@media(max-width:760px){.tour-track{height:145svh}.tour-sticky{top:70px;height:calc(100svh - 70px);min-height:500px}.tour-copy{left:7vw;right:7vw;bottom:15%}.tour-copy h1{font-size:clamp(48px,13vw,76px)}.tour-topline{left:7vw;right:7vw;top:20px;font-size:8px}.tour-hint{left:7vw;right:auto;bottom:7%}.tour-replay{right:7vw;bottom:7%}}
+@media(prefers-reduced-motion:reduce){.tour-hint:after{animation:none}}
+
 @media(max-width:1000px){.navlinks{gap:18px}.product-grid{grid-template-columns:repeat(3,1fr)}.hero-copy{padding-left:5vw}.show-grid{grid-template-columns:.85fr 1.15fr}.show-photo{height:470px}.editorial-copy{padding:8%}.materials .material{min-height:320px}}
 @media(max-width:760px){.header{height:70px}.menu{display:block}.navrow{gap:12px}.brand{font-size:23px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:22px 5vw 28px;align-items:flex-start;flex-direction:column;border-bottom:1px solid var(--line);gap:18px}.navlinks.open{display:flex}.navlinks a{font-size:12px}.navactions{gap:12px}.hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:95px 7vw 45px;order:2}.hero h1{font-size:clamp(48px,13vw,76px);margin:15px 0}.hero-image{min-height:54vh;order:1}.hero-stamp{width:82px;height:82px;font-size:11px}.introline{font-size:8px;letter-spacing:.1em}.section{padding:76px 0}.section-head{display:block;margin-bottom:28px}.section-head p{margin-top:15px}.collection-tools{display:block}.filters{margin-bottom:14px;flex-wrap:nowrap;overflow:auto;padding-bottom:7px}.filter{white-space:nowrap}.sort{margin-top:4px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 12px}.product-info{display:block}.product-info h3{font-size:16px}.price{display:block}.quick{opacity:1;transform:none;padding:10px}.editorial{grid-template-columns:1fr}.editorial-photo{min-height:390px}.editorial-copy{padding:65px 7vw}.show-grid{grid-template-columns:1fr;gap:25px}.show-photo{height:380px}.materials{grid-template-columns:1fr 1fr}.material{min-height:280px}.material:last-child{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr;row-gap:15px}.step{min-height:170px}.contact{grid-template-columns:1fr;gap:30px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.quickview{grid-template-columns:1fr}.quickview-image{min-height:300px;max-height:40vh}.quickview-copy{padding:28px}.quickview-copy h2{font-size:32px}}
 @media(max-width:420px){.wrap{width:88%}.product-grid{gap:22px 10px}.product-info h3{font-size:14px}.materials{grid-template-columns:1fr}.material,.material:last-child{grid-column:auto;min-height:340px}.steps{grid-template-columns:1fr}.step{min-height:0;border-right:0;border-bottom:1px solid #c9c4b9;margin:0;padding:18px 0}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.footer-bottom{display:block;line-height:2.2}}
@@ -40,10 +62,18 @@
 <div class="navactions"><button class="iconbtn" id="bagBtn" aria-label="Open shopping bag">Bag <span class="bagcount" id="count">0</span></button></div>
 </div></header>
 <main id="top">
-<section class="hero">
-<div class="hero-copy"><span class="eyebrow">A quieter kind of luxury</span><h1 class="serif">Furniture for a life <em>well lived.</em></h1><p>Thoughtful forms, honest materials and enduring design. Discover pieces that bring a sense of calm, character and belonging to every room.</p><div class="actions"><a class="btn" href="#collection">Explore the collection <span>↗</span></a><a class="btn ghost" href="#craft">Our philosophy</a></div></div>
-<div class="hero-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=88" alt="Warm, refined contemporary living room with natural materials" fetchpriority="high"><div class="hero-stamp">Made for<br>everyday<br>moments</div></div>
-</section>
+<section class="tour-track" id="tour" aria-label="Maison Aurel showroom film">
+<div class="tour-sticky" id="tourSticky">
+<video class="tour-video" id="tourVideo" muted playsinline preload="auto" poster="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=88" aria-label="Cinematic walkthrough of the Maison Aurel furniture showroom">
+<source src="/assets/maison-aurel-showroom.mp4" type="video/mp4">
+</video>
+<div class="tour-shade"></div>
+<div class="tour-topline"><span>MAISON AUREL · FURNITURE & OBJECTS</span><span>THE SHOWROOM FILM · 01</span></div>
+<div class="tour-copy"><span class="eyebrow">Step inside / Maison Aurel</span><h1>Spaces made<br><em>to be lived in.</em></h1><p>Scroll once through our world of considered furniture, natural materials and quietly confident design.</p></div>
+<div class="tour-hint" id="tourHint">Scroll to explore</div>
+<button class="tour-replay" id="tourReplay" type="button">Replay showroom tour ↻</button>
+<div class="tour-progress" aria-hidden="true"><span id="tourProgress"></span></div>
+</div></section>
 <div class="wrap introline"><span>Natural materials · Considered proportions</span><span>Objects with a sense of permanence</span></div>
 
 <section class="section wrap" id="collection">
@@ -128,6 +158,33 @@ document.addEventListener("click",e=>{
  if(e.target.closest("#continue"))closeBag();
  if(e.target.closest("[data-dialog-close]"))$("#quickDialog").close();
 });
+
+/* The showroom film is scrubbed by the visitor's scroll position. */
+const tourTrack=$("#tour"),tourSticky=$("#tourSticky"),tourVideo=$("#tourVideo"),tourProgress=$("#tourProgress");
+let tourScheduled=false,tourReady=false;
+function updateTourFrame(){
+ tourScheduled=false;if(!tourTrack||!tourVideo)return;
+ const travel=Math.max(1,tourTrack.offsetHeight-window.innerHeight);
+ const passed=Math.max(0,Math.min(travel,-tourTrack.getBoundingClientRect().top));
+ const progress=passed/travel;
+ if(tourProgress)tourProgress.style.width=(progress*100)+"%";
+ if(tourReady&&Number.isFinite(tourVideo.duration)&&tourVideo.duration>0){
+  const target=Math.max(0.001,Math.min(tourVideo.duration-0.04,progress*tourVideo.duration));
+  if(Math.abs(tourVideo.currentTime-target)>0.045){try{tourVideo.currentTime=target}catch(error){}}
+ }
+ if(tourSticky)tourSticky.classList.toggle("is-complete",progress>.985);
+}
+function scheduleTourFrame(){if(!tourScheduled){tourScheduled=true;requestAnimationFrame(updateTourFrame)}}
+if(tourVideo){
+ tourVideo.pause();
+ tourVideo.addEventListener("loadedmetadata",()=>{tourReady=true;updateTourFrame()});
+ tourVideo.addEventListener("error",()=>{if(tourSticky)tourSticky.classList.add("video-unavailable")});
+ window.addEventListener("scroll",scheduleTourFrame,{passive:true});
+ window.addEventListener("resize",scheduleTourFrame);
+ scheduleTourFrame();
+}
+$("#tourReplay")?.addEventListener("click",()=>window.scrollTo({top:tourTrack.offsetTop,behavior:"smooth"}));
+
 $("#sort").addEventListener("change",e=>{sortMode=e.target.value;renderProducts()});
 $("#bagBtn").addEventListener("click",openBag);$("#closeBag").addEventListener("click",closeBag);$("#shade").addEventListener("click",closeBag);
 $("#quickDialog").addEventListener("click",e=>{if(e.target===$("#quickDialog"))$("#quickDialog").close()});
