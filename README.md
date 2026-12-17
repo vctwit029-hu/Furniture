@@ -28,3 +28,8 @@ The enquiry and bag buttons currently use `mailto:`. No payment provider, invent
 ## Deployment
 
 The repository is connected to Vercel. Pushes to `main` can trigger production deployments once the Vercel Git integration is active.
+
+
+## Showroom film asset
+
+Upload the supplied MP4 to the repository root with this exact filename: `maison-aurel-showroom.mp4`. The homepage scroll-scrubs `/maison-aurel-showroom.mp4` through the pinned showroom tour section. Keep the file as an MP4 and do not rename it.
